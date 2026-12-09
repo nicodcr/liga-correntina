@@ -36,6 +36,7 @@ tests/        pytest
 - Siempre columnas explícitas; prohibido `SELECT *`.
 - Siempre alias con `AS`. Parámetros con `?`, nunca concatenar strings.
 - Partidos sin jugar tienen goles `NULL`: se tratan explícitamente.
+- Toda consulta que devuelve una lista lleva `ORDER BY` explícito, con criterio de desempate hasta que el orden quede único (el último criterio puede ser alfabético).
 - Consulta: máximo 25 líneas.
 
 ## Python
